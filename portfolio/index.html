@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shaik Aswiya — Frontend Developer. Responsive web apps built with HTML, CSS & JavaScript.">
+  <meta name="keywords" content="Frontend Developer, HTML, CSS, JavaScript, Portfolio, Shaik Aswiya">
+  <meta name="author" content="Shaik Aswiya">
+  <title>Shaik Aswiya | Frontend Developer Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <nav class="nav container">
+      <a class="logo" href="#">Aswiya</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul id="primary-navigation" class="nav-links" role="navigation" aria-label="Primary navigation" aria-hidden="true">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <section id="home" class="hero full-screen">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <h1 class="name">Shaik Aswiya</h1>
+          <p class="subtitle">Frontend Developer | B.Tech Student</p>
+          <p class="intro">Motivated first-year engineering student passionate about building responsive and user-friendly web applications.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn outline" href="#contact">Contact Me</a>
+          </div>
+          <div class="socials">
+            <a class="icon" href="#" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-10 0C3.27.65 2.09 1 2.09 1A5.07 5.07 0 0 0 2 4.77c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 7.5 17.13V21"></path></svg>
+            </a>
+            <a class="icon" href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-10 0C3.27.65 2.09 1 2.09 1A5.07 5.07 0 0 0 2 4.77c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 7.5 17.13V21"></path><rect x="2" y="9" width="4" height="11"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img src="images/project1.svg" alt="illustration"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about container reveal">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I am studying at NRI Institution of Technology. I am interested in frontend development and building accessible, responsive user interfaces. I have a strong foundation in HTML, CSS and JavaScript and enjoy learning modern web development techniques.</p>
+          <a class="btn primary" href="images/Shaik-Aswiya-Resume.pdf" download>Download Resume</a>
+        </div>
+        <div class="about-stats">
+          <div class="card soft">
+            <h3>Education</h3>
+            <p>B.Tech — NRI Institution of Technology</p>
+          </div>
+          <div class="card soft">
+            <h3>Focus</h3>
+            <p>Engineering & Web Development</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills container">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills-grid reveal">
+        <div class="skill card">
+          <h4>HTML</h4>
+          <div class="progress"><span data-value="90"></span></div>
+        </div>
+        <div class="skill card">
+          <h4>CSS</h4>
+          <div class="progress"><span data-value="85"></span></div>
+        </div>
+        <div class="skill card">
+          <h4>JavaScript</h4>
+          <div class="progress"><span data-value="75"></span></div>
+        </div>
+        <div class="skill card">
+          <h4>Responsive Design</h4>
+          <div class="progress"><span data-value="80"></span></div>
+        </div>
+        <div class="skill card">
+          <h4>Git & GitHub</h4>
+          <div class="progress"><span data-value="70"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects container">
+      <h2 class="reveal">Projects</h2>
+      <div class="projects-grid">
+        <article class="project card reveal" tabindex="0" role="article" aria-label="Calculator App project">
+          <div class="project-media">
+            <img src="images/project1.svg" alt="Calculator App">
+            <div class="overlay">
+              <p>Simple calculator with keyboard support and responsive layout.</p>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Calculator App</h3>
+            <p>Built with HTML, CSS and JavaScript — focuses on functionality and responsive UI.</p>
+            <div class="tags">HTML • CSS • JavaScript</div>
+            <div class="project-actions">
+              <a class="btn outline" href="#">GitHub</a>
+              <a class="btn primary" href="#">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card reveal" tabindex="0" role="article" aria-label="Image Gallery project">
+          <div class="project-media">
+            <img src="images/project2.svg" alt="Image Gallery">
+            <div class="overlay">
+              <p>Responsive image gallery with lightbox effect and smooth transitions.</p>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Image Gallery</h3>
+            <p>Gallery featuring grid layout, hover effects and lightbox implemented in vanilla JS.</p>
+            <div class="tags">HTML • CSS • JavaScript</div>
+            <div class="project-actions">
+              <a class="btn outline" href="#">GitHub</a>
+              <a class="btn primary" href="#">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card reveal" tabindex="0" role="article" aria-label="Personal Portfolio project">
+          <div class="project-media">
+            <img src="images/project3.svg" alt="Personal Portfolio">
+            <div class="overlay">
+              <p>Personal portfolio website showcasing projects, skills and contact form.</p>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive, accessible and optimized portfolio built from scratch.</p>
+            <div class="tags">HTML • CSS • JavaScript</div>
+            <div class="project-actions">
+              <a class="btn outline" href="#">GitHub</a>
+              <a class="btn primary" href="#">Live Demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section education container reveal">
+      <h2>Education</h2>
+      <div class="card soft">
+        <h3>B.Tech — NRI Institution of Technology</h3>
+        <p>First Year — Focus: Engineering & Web Development</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact container">
+      <h2 class="reveal">Contact</h2>
+      <div class="contact-grid reveal">
+        <form id="contactForm" class="card form" novalidate aria-label="Contact form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+          <div id="formMsg" class="form-msg" aria-live="polite" role="status"></div>
+        </form>
+        <div class="contact-info card soft">
+          <h3>Get in touch</h3>
+          <p>Feel free to reach out for internships or collaboration.</p>
+          <p>Email: <a href="mailto:shaikaswiya@example.com">shaikaswiya@example.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Shaik Aswiya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

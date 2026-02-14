@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" rx="20" fill="#071428"/>
+  <g fill="#0b2735">
+    <circle cx="160" cy="140" r="60" fill="#12334a"/>
+    <circle cx="300" cy="220" r="48" fill="#163c51"/>
+    <circle cx="420" cy="110" r="36" fill="#1b4a61"/>
+  </g>
+  <text x="50%" y="85%" dominant-baseline="middle" text-anchor="middle" fill="#7fb3ff" font-family="sans-serif" font-size="28">Image Gallery</text>
+</svg>
